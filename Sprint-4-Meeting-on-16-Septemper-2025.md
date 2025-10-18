@@ -425,6 +425,6 @@ class ScoreController extends Controller
 
 GIAO DIỆN - Thêm điểm
 
-<img width="1917" height="951" alt="image" src="https://github.com/user-attachments/assets/121c3da5-6af4-4689-9769-bea69ea417c7" />
+<img width="1917" height="951" alt="Ảnh chụp màn hình 2025-10-18 101643" src="https://github.com/user-attachments/assets/d76781ad-7f1e-42cf-ad70-11af77e1b97f" />
 
 
