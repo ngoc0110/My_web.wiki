@@ -173,9 +173,10 @@ GIAO DIỆN
 
 - Trang Đăng Nhập:
 
-<img width="1919" height="954" alt="image" src="https://github.com/user-attachments/assets/0ac9f79b-6a4b-4e81-8aa4-3826909f722b" />
+<img width="1919" height="956" alt="Ảnh chụp màn hình 2025-10-18 013255" src="https://github.com/user-attachments/assets/a0c71722-3cca-4f8e-9f4f-a7569c625ace" />
+
 
 - Trang Danh Sách Sinh Viên sau khi đăng nhập thành công:
 
-<img width="1914" height="957" alt="image" src="https://github.com/user-attachments/assets/bbf67a4f-cb10-434b-a104-e80fd1405586" />
+<img width="1917" height="950" alt="Ảnh chụp màn hình 2025-10-18 020015" src="https://github.com/user-attachments/assets/fede1340-c6cb-421b-93a7-c2001c25193c" />
 
