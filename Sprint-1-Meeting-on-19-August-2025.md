@@ -1,4 +1,4 @@
-# 🧩 Module 1: PHP Cơ Bản
+# Module 1: PHP Cơ Bản
 
 ## 1.1 Giới thiệu PHP
 **PHP (Hypertext Preprocessor)** là một ngôn ngữ lập trình **mã nguồn mở** được sử dụng phổ biến trong **phát triển web**.  
