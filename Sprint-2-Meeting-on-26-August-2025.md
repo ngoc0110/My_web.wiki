@@ -22,7 +22,7 @@ Nó cung cấp một bộ công cụ và cấu trúc giúp lập trình viên **
 - **MySQL hoặc MariaDB**  
 - **Node.js & NPM** (để chạy frontend và compile assets)  
 
-### 🧾 Các bước cài đặt
+### Các bước cài đặt
 
 1. Cài đặt Laravel thông qua Composer
 ```bash
