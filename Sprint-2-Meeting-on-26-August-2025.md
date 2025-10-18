@@ -73,7 +73,7 @@ student_management/
 ```
 
 GIAO DIỆN
-<img width="1919" height="956" alt="image" src="https://github.com/user-attachments/assets/70b0fe55-0b6f-4658-abab-41bc2955600b" />
 
+<img width="1919" height="956" alt="Ảnh chụp màn hình 2025-10-18 013255" src="https://github.com/user-attachments/assets/edf890e3-c86a-40c5-bab2-c539f62beea4" />
 
 
