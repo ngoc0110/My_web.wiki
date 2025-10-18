@@ -143,7 +143,8 @@ class StudentApiController extends Controller
 ## 4. DEMO
 **GET danh sách sinh viên**
 
-<img width="1918" height="1003" alt="Ảnh chụp màn hình 2025-10-18 222218" src="https://github.com/user-attachments/assets/8bad6a10-43d0-4144-bac0-5fb2a94ac46e" />
+<img width="1918" height="1011" alt="Ảnh chụp màn hình 2025-10-18 110842" src="https://github.com/user-attachments/assets/39e30dd5-e636-4193-9ec7-6658b27d2f67" />
+
 
 
 **PUT danh sách sinh viên**
