@@ -301,7 +301,8 @@ Nhờ Blade, chúng ta có thể tách layout, tái sử dụng partials, bảo 
 ```
 
 GIAO DIỆN: 
-<img width="1917" height="950" alt="image" src="https://github.com/user-attachments/assets/eb66e759-4f38-421c-b76d-b97d8bb865aa" />
+<img width="1917" height="950" alt="Ảnh chụp màn hình 2025-10-18 020015" src="https://github.com/user-attachments/assets/e42e9a8c-eba7-4925-93c3-352358b0c96b" />
+
 
 --- 
 
