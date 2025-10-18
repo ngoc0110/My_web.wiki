@@ -137,7 +137,7 @@ public function create(Request $request)
 
 GIAO DIỆN
 - Khi submit thành công
-<img width="1913" height="951" alt="image" src="https://github.com/user-attachments/assets/470c447d-2709-467c-b099-ea647e3d6e38" />
+<img width="1913" height="951" alt="Ảnh chụp màn hình 2025-10-18 105312" src="https://github.com/user-attachments/assets/4b6a6b2e-1157-4a57-8fe8-3bce23bf6455" />
 
 - Khi submit thất bại
-<img width="1919" height="957" alt="image" src="https://github.com/user-attachments/assets/96db1fb6-a86f-411b-b824-4fe8f8deee1f" />
+<img width="1919" height="957" alt="Ảnh chụp màn hình 2025-10-18 105346" src="https://github.com/user-attachments/assets/76556370-0ef3-4ade-896e-3ef503d5e199" />
